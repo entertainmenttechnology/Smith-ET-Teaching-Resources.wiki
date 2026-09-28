@@ -4,6 +4,18 @@ This Wiki collects current, reusable teaching guides and reference materials for
 
 ## Browse Resources
 
+### Getting Started
+
+- [GitHub Onboarding and Local Workflow](GitHub-Onboarding-and-Local-Workflow) — create an account, install local tools, choose the correct course repository path, and use official GitHub tutorials.
+
+### Project Management and Collaboration
+
+- [GitHub Issues, Projects, and Discussions](GitHub-Issues-Projects-and-Discussions) — create issues and sub-issues, use a Kanban board, and enable/use Discussions.
+
+### Research
+
+- [Zotero Research Workflow](Zotero-Research-Workflow) — install Zotero, join a shared library, save and annotate sources, and generate a bibliography.
+
 ### Visualization and Communication
 
 - [Visualization Tools and Methods](Visualization-Tools-and-Methods) — choose tools and formats for project development, career analysis, presentations, and portfolios.
